@@ -1,0 +1,4 @@
+interface:
+  display_name: "MEIHUAYISHU"
+  short_description: "梅花易数起卦排盘、体用五行、互变卦和通俗解卦辅助。"
+  default_prompt: "使用 $meihua-yishu 技能处理梅花易数问题；先确认起卦方式，再用脚本排盘，不混用紫微斗数、八字或六爻体系。"

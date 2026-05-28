@@ -1,0 +1,27 @@
+{
+  "name": "meihuayishu-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MEIHUAYISHU skill with deterministic Plum Blossom divination chart calculation.",
+  "keywords": [
+    "mei-hua-yi-shu",
+    "meihua-yishu",
+    "plum-blossom-divination",
+    "chinese-divination",
+    "i-ching",
+    "ai-agent",
+    "codex-skill",
+    "workbuddy",
+    "lunar-javascript"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "paipan": "node scripts/meihua-chart.mjs",
+    "test": "node scripts/validate-fixtures.mjs",
+    "audit": "node scripts/audit-release.mjs"
+  },
+  "dependencies": {
+    "lunar-javascript": "1.7.3"
+  }
+}
